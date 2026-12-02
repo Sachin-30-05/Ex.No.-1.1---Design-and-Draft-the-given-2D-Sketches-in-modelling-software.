@@ -53,7 +53,8 @@ step 10: Click design, then drawing from design and place the front view ,top vi
 
 ## OUTPUT
 
-<img width="1011" height="717" alt="Screenshot 2026-11-23 190147" src="https://github.com/user-attachments/assets/6b5bb6d8-86eb-4381-8b7a-c761620bd100" />
+<img width="1011" height="717" alt="Screenshot 2026-11-23 190147" src="https://github.com/user-attachments/assets/16eb04b7-9686-4a81-af68-182a9146d6c7" />
+
 
 
 ## RESULT
